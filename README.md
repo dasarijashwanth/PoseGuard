@@ -424,3 +424,4 @@ To collect validation data, serve `experiments/webcam-validation-experiment.html
 2. **Live deploy of the API:** Day 9 made the repo Render-ready and Day 10 AWS-ready; the live URL still needs his clicks (`docs/DEPLOY.md` free, `docs/DEPLOY_AWS.md` about $25/month). Once it exists it goes into this README.
 3. **Live deploy of the demo:** the Day 18 Streamlit app is deploy-ready on Streamlit Community Cloud (free); same story, his clicks, then the link goes here.
 4. **Then Week 6:** the Autonomous Job Application and Form-Fill Agent starts only after PoseGuard wraps.
+This project is tested with BrowserStack.
