@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoseGuard — posture cues, measured honestly</title>
+<meta name="description" content="PoseGuard is a non-commercial open-source Python, AI, and ML project that tests whether webcam posture cues can be measured honestly.">
+<style>
+:root{color-scheme:light dark;--bg:#0b1220;--card:#111c30;--text:#eef4ff;--muted:#b8c6dd;--accent:#2dd4bf;--link:#7dd3fc}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+main{max-width:960px;margin:0 auto;padding:56px 24px 40px}h1{font-size:clamp(2.6rem,7vw,4.5rem);line-height:1.05;margin:.2em 0}h2{margin-top:0}.eyebrow{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase}.lede{font-size:1.25rem;color:var(--muted);max-width:44rem}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0}.btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--accent);color:#04201b;font-weight:700;text-decoration:none}.btn.secondary{background:transparent;color:var(--link);border:1px solid var(--link)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:32px 0}.card{background:var(--card);border:1px solid #223454;border-radius:16px;padding:20px}.card p{color:var(--muted)}a{color:var(--link)}footer{border-top:1px solid #223454;margin-top:40px;padding-top:24px;color:var(--muted)}footer nav{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:16px}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">Open source · Non-commercial</p>
+<h1>PoseGuard</h1>
+<p class="lede">Posture cues, measured honestly. PoseGuard is a Python, AI, and ML project that tests whether webcam posture cues — head tilt and shoulder tilt — can be measured reliably enough to be useful.</p>
+<div class="actions">
+<a class="btn" href="https://github.com/dasarijashwanth/PoseGuard">View PoseGuard on GitHub</a>
+<a class="btn secondary" href="https://dasarijashwanth-poseguard-demoapp-7dxpwy.streamlit.app/">Open the live demo</a>
+</div>
+<section class="grid" aria-label="About PoseGuard">
+<article class="card"><h2>What it does</h2><p>The browser demo shell estimates pose landmarks locally, exports angles to CSV, and the Python pipeline evaluates each cue against real session data.</p></article>
+<article class="card"><h2>How it works</h2><p>Collect landmarks, evaluate cues with circular angle math, validate thresholds statistically, train per-cue classifiers, and serve predictions with FastAPI — with MLflow tracking each run.</p></article>
+<article class="card"><h2>The honest verdict</h2><p>Nothing passes the gate yet. The classifier does not beat the simple rule baseline, and this site says so plainly instead of overselling the result.</p></article>
+<article class="card"><h2>Privacy</h2><p>Frame processing happens locally in the browser. No camera images are recorded or uploaded, and there are no accounts or cloud databases.</p></article>
+</section>
+<footer>
+<nav aria-label="Project links">
+<a href="https://github.com/dasarijashwanth/PoseGuard">GitHub repository</a>
+<a href="https://github.com/dasarijashwanth/PoseGuard/blob/main/LICENSE">MIT License</a>
+<a href="https://github.com/dasarijashwanth/PoseGuard/blob/main/CODE_OF_CONDUCT.md">Code of Conduct</a>
+<a href="https://github.com/dasarijashwanth/PoseGuard/blob/main/CONTRIBUTING.md">Contributing</a>
+</nav>
+<p><a href="https://www.netlify.com/">This site is powered by Netlify</a></p>
+</footer>
+</main>
+</body>
+</html>
