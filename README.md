@@ -192,7 +192,7 @@ Serve the API:
 uvicorn experiments.model.api:app --port 8000
 ```
 
-Run the tests (360/360 in one combined run: 91 eval + 269 model):
+Run the tests (379/379 in one combined run: 91 eval + 288 model):
 
 ```bash
 python -m pytest experiments/ -q
